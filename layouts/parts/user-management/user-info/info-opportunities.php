@@ -32,7 +32,7 @@
                   <a class="btn btn-small btn-success" href="<?php echo $opportunity->archiveUrl; ?>"><?php \MapasCulturais\i::_e("arquivar");?></a>
 
               <?php elseif ($opportunity->status === Opportunity::STATUS_DRAFT): ?>
-                  <a class="btn btn-small btn-warning" href="<?php echo $opportunity->publishUrl; ?>"><?php \MapasCulturais\i::_e("publicar");?></a>
+                  <a class="btn btn-small btn-warning" href="<?php echo $opportunity->publishUrl; ?>" onclick="return confirm('<?php \MapasCulturais\i::esc_attr_e('Deseja publicar esta oportunidade? Ela ficará disponível publicamente.'); ?>');"><?php \MapasCulturais\i::_e("publicar");?></a>
                   <a class="btn btn-small btn-danger" href="<?php echo $opportunity->deleteUrl; ?>"><?php \MapasCulturais\i::_e("excluir");?></a>
 
               <?php elseif ($opportunity->status === Opportunity::STATUS_ARCHIVED): ?>
